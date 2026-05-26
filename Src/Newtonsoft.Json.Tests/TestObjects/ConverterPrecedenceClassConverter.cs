@@ -25,10 +25,10 @@
 
 using System;
 using System.Globalization;
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public abstract class ConverterPrecedenceClassConverter : JsonConverter
     {

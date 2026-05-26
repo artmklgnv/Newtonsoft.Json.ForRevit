@@ -24,10 +24,10 @@
 #endregion
 
 using System;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Globalization;
 
-namespace Newtonsoft.Json
+namespace Newtonsoft.Json.ForRevit
 {
     /// <summary>
     /// Instructs the <see cref="JsonSerializer"/> to use the specified <see cref="JsonConverter"/> when serializing the member or class.

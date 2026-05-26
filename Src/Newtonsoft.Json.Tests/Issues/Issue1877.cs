@@ -23,20 +23,20 @@
 // OTHER DEALINGS IN THE SOFTWARE.
 #endregion
 
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Linq.JsonPath;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Linq.JsonPath;
 using System;
 using System.Collections.Generic;
-using Newtonsoft.Json.Converters;
+using Newtonsoft.Json.ForRevit.Converters;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
 
-namespace Newtonsoft.Json.Tests.Issues
+namespace Newtonsoft.Json.ForRevit.Tests.Issues
 {
     [TestFixture]
     public class Issue1877

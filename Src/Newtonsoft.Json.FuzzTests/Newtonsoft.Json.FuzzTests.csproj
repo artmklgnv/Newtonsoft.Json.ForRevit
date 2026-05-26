@@ -8,14 +8,14 @@
     <Product>Json.NET</Product>
     <NeutralLanguage>en-US</NeutralLanguage>
     <Copyright>Copyright © James Newton-King 2008</Copyright>
-    <AssemblyName>Newtonsoft.Json.FuzzTests</AssemblyName>
-    <RootNamespace>Newtonsoft.Json.FuzzTests</RootNamespace>
+    <AssemblyName>Newtonsoft.Json.ForRevit.FuzzTests</AssemblyName>
+    <RootNamespace>Newtonsoft.Json.ForRevit.FuzzTests</RootNamespace>
     <IsPackable>false</IsPackable>
     <Nullable>enable</Nullable>
     <!-- Disabled because SourceLink isn't referenced to calculate paths -->
     <DeterministicSourcePaths>false</DeterministicSourcePaths>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj" />
+    <ProjectReference Include="..\Newtonsoft.Json.ForRevit\Newtonsoft.Json.ForRevit.csproj" />
   </ItemGroup>
 </Project>

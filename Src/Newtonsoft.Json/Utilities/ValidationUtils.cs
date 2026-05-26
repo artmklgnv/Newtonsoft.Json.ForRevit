@@ -27,7 +27,7 @@ using System;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.CompilerServices;
 
-namespace Newtonsoft.Json.Utilities
+namespace Newtonsoft.Json.ForRevit.Utilities
 {
     internal static class ValidationUtils
     {

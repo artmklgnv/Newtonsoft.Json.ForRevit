@@ -85,7 +85,7 @@ INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRIN
 FOR A PARTICULAR PURPOSE.
 
 
-[github]: https://github.com/JamesNK/Newtonsoft.Json
+[github]: https://github.com/JamesNK/Newtonsoft.Json.ForRevit
 [documentation]: https://www.newtonsoft.com/json/help
 [stackoverflow]: https://stackoverflow.com/questions/tagged/json.net
 [dropbox]: https://www.dropbox.com

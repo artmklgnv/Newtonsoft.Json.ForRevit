@@ -29,9 +29,9 @@ using System.IO;
 using System.Linq;
 using System.Xml;
 using BenchmarkDotNet.Attributes;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 
-namespace Newtonsoft.Json.Tests.Benchmarks
+namespace Newtonsoft.Json.ForRevit.Tests.Benchmarks
 {
     public class JsonTextReaderBenchmarks
     {

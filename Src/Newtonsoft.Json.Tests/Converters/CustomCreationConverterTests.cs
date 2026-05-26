@@ -25,19 +25,19 @@
 
 using System;
 using System.Collections.Generic;
-using Newtonsoft.Json.Converters;
-using Newtonsoft.Json.Tests.TestObjects;
-using Newtonsoft.Json.Tests.TestObjects.Organization;
+using Newtonsoft.Json.ForRevit.Converters;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects.Organization;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 
 #endif
 
-namespace Newtonsoft.Json.Tests.Converters
+namespace Newtonsoft.Json.ForRevit.Tests.Converters
 {
     [TestFixture]
     public class CustomCreationConverterTests : TestFixtureBase

@@ -30,7 +30,7 @@ using System.Xml;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 
@@ -38,7 +38,7 @@ using NUnit.Framework;
 
 #if !(NET20 || DNXCORE50 || PORTABLE || PORTABLE40) || NETSTANDARD2_0 || NET6_0_OR_GREATER
 
-namespace Newtonsoft.Json.Tests.Documentation.Samples.Xml
+namespace Newtonsoft.Json.ForRevit.Tests.Documentation.Samples.Xml
 {
     [TestFixture]
     public class ConvertXmlToJsonForceArray : TestFixtureBase

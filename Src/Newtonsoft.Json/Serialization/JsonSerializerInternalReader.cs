@@ -38,17 +38,17 @@ using System.Numerics;
 #endif
 using System.Reflection;
 using System.Runtime.Serialization;
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Runtime.CompilerServices;
 using System.Diagnostics.CodeAnalysis;
 #if !HAVE_LINQ
-using Newtonsoft.Json.Utilities.LinqBridge;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
 #else
 using System.Linq;
 #endif
 
-namespace Newtonsoft.Json.Serialization
+namespace Newtonsoft.Json.ForRevit.Serialization
 {
     internal class JsonSerializerInternalReader : JsonSerializerInternalBase
     {

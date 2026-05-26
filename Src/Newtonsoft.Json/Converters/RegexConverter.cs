@@ -26,13 +26,13 @@
 using System;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.RegularExpressions;
-using Newtonsoft.Json.Bson;
+using Newtonsoft.Json.ForRevit.Bson;
 using System.Globalization;
 using System.Runtime.CompilerServices;
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json.Converters
+namespace Newtonsoft.Json.ForRevit.Converters
 {
     /// <summary>
     /// Converts a <see cref="Regex"/> to and from JSON and BSON.

@@ -26,7 +26,7 @@
 using System;
 using System.Diagnostics;
 
-namespace Newtonsoft.Json.Utilities
+namespace Newtonsoft.Json.ForRevit.Utilities
 {
     internal static class BoxedPrimitives
     {

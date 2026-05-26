@@ -24,10 +24,10 @@
 #endregion
 
 using System;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Globalization;
 
-namespace Newtonsoft.Json.Serialization
+namespace Newtonsoft.Json.ForRevit.Serialization
 {
     internal class DefaultReferenceResolver : IReferenceResolver
     {

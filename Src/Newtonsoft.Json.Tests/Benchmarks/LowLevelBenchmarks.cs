@@ -34,16 +34,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using BenchmarkDotNet.Attributes;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 #if !PORTABLE || NETSTANDARD2_0 || NET6_0_OR_GREATER
 using MemberTypes = System.Reflection.MemberTypes;
 using BindingFlags = System.Reflection.BindingFlags;
 #else
-using MemberTypes = Newtonsoft.Json.Utilities.MemberTypes;
-using BindingFlags = Newtonsoft.Json.Utilities.BindingFlags;
+using MemberTypes = Newtonsoft.Json.ForRevit.Utilities.MemberTypes;
+using BindingFlags = Newtonsoft.Json.ForRevit.Utilities.BindingFlags;
 #endif
 
-namespace Newtonsoft.Json.Tests.Benchmarks
+namespace Newtonsoft.Json.ForRevit.Tests.Benchmarks
 {
     public class LowLevelBenchmarks
     {

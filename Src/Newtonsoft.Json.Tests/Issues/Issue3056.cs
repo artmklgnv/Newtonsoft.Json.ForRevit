@@ -1,22 +1,22 @@
 ﻿using System.Linq;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 using System;
 
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 using TestCase = Xunit.InlineDataAttribute;
 #else
 using NUnit.Framework;
 #endif
 
-namespace Newtonsoft.Json.Tests.Issues
+namespace Newtonsoft.Json.ForRevit.Tests.Issues
 {
     public class Issue3056
     {
         [Test]
-        //https://github.com/JamesNK/Newtonsoft.Json/issues/3056
+        //https://github.com/JamesNK/Newtonsoft.Json.ForRevit/issues/3056
         public void RoundTripOfNestedArraysWithOneItem()
         {
             var json = @"{""test"":[[""1""]]}";
@@ -24,7 +24,7 @@ namespace Newtonsoft.Json.Tests.Issues
         }
 
         [Test]
-        //https://github.com/JamesNK/Newtonsoft.Json/issues/3056
+        //https://github.com/JamesNK/Newtonsoft.Json.ForRevit/issues/3056
         public void RoundTripOfDeeperNestedArrays()
         {
             var json = @"{""test"":[[[[[""1""]]]]]}";

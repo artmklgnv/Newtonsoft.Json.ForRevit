@@ -27,9 +27,9 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json.Serialization
+namespace Newtonsoft.Json.ForRevit.Serialization
 {
     /// <summary>
     /// Resolves member mappings for a type, camel casing property names.

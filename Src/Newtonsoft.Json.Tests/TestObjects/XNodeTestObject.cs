@@ -30,7 +30,7 @@ using System.Text;
 using System.Xml.Linq;
 #endif
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
 #if !NET20
     public class XNodeTestObject

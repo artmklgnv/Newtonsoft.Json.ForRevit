@@ -25,7 +25,7 @@
 
 using System.ComponentModel;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public class JsonPropertyWithHandlingValues
     {

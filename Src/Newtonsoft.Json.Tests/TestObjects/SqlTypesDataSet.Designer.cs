@@ -12,7 +12,7 @@
 
 #pragma warning disable 1591
 
-namespace Newtonsoft.Json.Tests.TestObjects {
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects {
     
     
     /// <summary>

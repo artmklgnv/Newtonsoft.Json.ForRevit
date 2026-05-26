@@ -32,9 +32,9 @@ using System.Text;
 using System;
 using System.Linq.Expressions;
 using System.Reflection;
-using Newtonsoft.Json.Serialization;
+using Newtonsoft.Json.ForRevit.Serialization;
 
-namespace Newtonsoft.Json.Utilities
+namespace Newtonsoft.Json.ForRevit.Utilities
 {
     internal class ExpressionReflectionDelegateFactory : ReflectionDelegateFactory
     {

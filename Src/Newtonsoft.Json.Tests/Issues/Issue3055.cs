@@ -1,20 +1,20 @@
 ﻿using System.Linq;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 using TestCase = Xunit.InlineDataAttribute;
 #else
 using NUnit.Framework;
 #endif
 
-namespace Newtonsoft.Json.Tests.Issues
+namespace Newtonsoft.Json.ForRevit.Tests.Issues
 {
     public class Issue3055
     {
         [Test]
-        //https://github.com/JamesNK/Newtonsoft.Json/issues/3055
+        //https://github.com/JamesNK/Newtonsoft.Json.ForRevit/issues/3055
         public void RoundTripWithSpecialCharacters()
         {
             var json = @"{""test:a"":[[""1""],""2""],""test b"":[""3""],""test#c"":[""4""],""test$d"":[""5""],""test%e"":[""6""],""test:f"":[""5""]}";

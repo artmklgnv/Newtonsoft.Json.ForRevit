@@ -27,13 +27,13 @@ using System;
 using System.Globalization;
 using System.ComponentModel;
 using System.Collections.Generic;
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Utilities;
-using Newtonsoft.Json.Serialization;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Utilities;
+using Newtonsoft.Json.ForRevit.Serialization;
 using System.Diagnostics.CodeAnalysis;
 
 #if !HAVE_LINQ
-using Newtonsoft.Json.Utilities.LinqBridge;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
 #else
 using System.Linq;
 
@@ -41,7 +41,7 @@ using System.Linq;
 
 #nullable disable
 
-namespace Newtonsoft.Json.Schema
+namespace Newtonsoft.Json.ForRevit.Schema
 {
     /// <summary>
     /// <para>

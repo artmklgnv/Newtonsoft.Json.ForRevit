@@ -28,11 +28,11 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.Runtime.Serialization;
-using Newtonsoft.Json.Converters;
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Tests.TestObjects.Organization;
+using Newtonsoft.Json.ForRevit.Converters;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects.Organization;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public class PersonConverter : CustomCreationConverter<IPerson>
     {

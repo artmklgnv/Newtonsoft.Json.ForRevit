@@ -29,17 +29,17 @@ using System.Text;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
 using System.Runtime.Serialization;
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Tests.Serialization;
-using Staff = Newtonsoft.Json.Tests.TestObjects.Organization.Employee;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Tests.Serialization;
+using Staff = Newtonsoft.Json.ForRevit.Tests.TestObjects.Organization.Employee;
 
-namespace Newtonsoft.Json.Tests.Documentation.Samples.Serializer
+namespace Newtonsoft.Json.ForRevit.Tests.Documentation.Samples.Serializer
 {
     [TestFixture]
     public class DefaultSettings : TestFixtureBase

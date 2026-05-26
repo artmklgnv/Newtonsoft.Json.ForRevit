@@ -26,7 +26,7 @@
 #if !NET20
 using System.Runtime.Serialization;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public enum EnumA
     {

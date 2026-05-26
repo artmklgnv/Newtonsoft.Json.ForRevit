@@ -30,34 +30,34 @@ using System.IO;
 using System.Reflection;
 using System.Text.RegularExpressions;
 #if (NET20 || NET35)
-using Newtonsoft.Json.Serialization;
+using Newtonsoft.Json.ForRevit.Serialization;
 #else
 using System.Runtime.Serialization.Json;
 #endif
 using System.Text;
 using System.Threading;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 #if DNXCORE50
 using Xunit;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 using XAssert = Xunit.Assert;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Collections;
 #if !(NET20 || NET35 || NET40 || PORTABLE40)
 using System.Threading.Tasks;
 #endif
 #if NET20
-using Newtonsoft.Json.Utilities.LinqBridge;
-using Action = Newtonsoft.Json.Serialization.Action;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
+using Action = Newtonsoft.Json.ForRevit.Serialization.Action;
 #else
 using System.Linq;
 
 #endif
 
-namespace Newtonsoft.Json.Tests
+namespace Newtonsoft.Json.ForRevit.Tests
 {
     public class TestReflectionUtils
     {

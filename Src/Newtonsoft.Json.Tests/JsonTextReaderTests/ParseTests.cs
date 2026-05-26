@@ -27,7 +27,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 #if !(NET20 || NET35 || PORTABLE40 || PORTABLE) || NETSTANDARD1_3 || NETSTANDARD2_0 || NET6_0_OR_GREATER
 using System.Numerics;
 #endif
@@ -35,25 +35,25 @@ using System.Text;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json;
+using Newtonsoft.Json.ForRevit;
 using System.IO;
 using System.Net;
 using System.Net.Sockets;
 using System.Threading;
 #if NET20
-using Newtonsoft.Json.Utilities.LinqBridge;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
 #else
 using System.Linq;
 #endif
 using System.Xml;
-using Newtonsoft.Json.Tests.TestObjects.JsonTextReaderTests;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects.JsonTextReaderTests;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json.Tests.JsonTextReaderTests
+namespace Newtonsoft.Json.ForRevit.Tests.JsonTextReaderTests
 {
     [TestFixture]
 #if !DNXCORE50

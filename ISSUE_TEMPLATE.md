@@ -34,5 +34,5 @@ GitHub issues are only for reporting bugs, not questions or help.
 ### Steps to reproduce
 
 ```csharp
-// Your calls to Newtonsoft.Json here
+// Your calls to Newtonsoft.Json.ForRevit here
 ```

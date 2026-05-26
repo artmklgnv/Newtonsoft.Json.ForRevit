@@ -11,7 +11,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Newtonsoft.Json.Tests.LinqToSql
+namespace Newtonsoft.Json.ForRevit.Tests.LinqToSql
 {
 	using System.Data.Linq;
 	using System.Data.Linq.Mapping;

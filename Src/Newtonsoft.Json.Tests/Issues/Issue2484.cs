@@ -27,18 +27,18 @@
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
 using System.Collections.Generic;
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Converters;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Converters;
 using System.Collections;
 using System;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 
-namespace Newtonsoft.Json.Tests.Issues
+namespace Newtonsoft.Json.ForRevit.Tests.Issues
 {
     [TestFixture]
     public class Issue2484
@@ -48,7 +48,7 @@ namespace Newtonsoft.Json.Tests.Issues
         {
             var json = "[]";
             var ex = ExceptionAssert.Throws<JsonSerializationException>(() => JsonConvert.DeserializeObject(json, typeof(JObject)));
-            Assert.AreEqual("Deserialized JSON type 'Newtonsoft.Json.Linq.JArray' is not compatible with expected type 'Newtonsoft.Json.Linq.JObject'. Path '', line 1, position 2.", ex.Message);
+            Assert.AreEqual("Deserialized JSON type 'Newtonsoft.Json.ForRevit.Linq.JArray' is not compatible with expected type 'Newtonsoft.Json.ForRevit.Linq.JObject'. Path '', line 1, position 2.", ex.Message);
         }
     }
 }

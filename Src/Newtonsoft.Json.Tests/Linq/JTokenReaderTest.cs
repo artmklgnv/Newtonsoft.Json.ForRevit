@@ -29,20 +29,20 @@ using System.Text;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json;
+using Newtonsoft.Json.ForRevit;
 using System.IO;
 #if !(NET20 || NET35 || PORTABLE40 || PORTABLE) || NETSTANDARD1_3 || NETSTANDARD2_0 || NET6_0_OR_GREATER
 using System.Numerics;
 #endif
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Tests.Serialization;
-using Newtonsoft.Json.Tests.TestObjects;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Tests.Serialization;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects;
 
-namespace Newtonsoft.Json.Tests.Linq
+namespace Newtonsoft.Json.ForRevit.Tests.Linq
 {
     [TestFixture]
     public class JTokenReaderTest : TestFixtureBase

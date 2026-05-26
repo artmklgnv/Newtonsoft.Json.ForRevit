@@ -1,8 +1,8 @@
 ﻿
 #if !HAVE_TRACE_WRITER
-using Newtonsoft.Json.Serialization;
+using Newtonsoft.Json.ForRevit.Serialization;
 
-namespace Newtonsoft.Json
+namespace Newtonsoft.Json.ForRevit
 {
     /// <summary>
     /// Specifies what messages to output for the <see cref="ITraceWriter"/> class.

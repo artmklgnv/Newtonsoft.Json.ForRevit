@@ -26,9 +26,9 @@
 using System;
 using System.Globalization;
 using System.Runtime.Serialization;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json
+namespace Newtonsoft.Json.ForRevit
 {
     /// <summary>
     /// The exception thrown when an error occurs while reading JSON text.

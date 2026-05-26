@@ -26,14 +26,14 @@
 using System;
 using System.Collections.Generic;
 #if !HAVE_LINQ
-using Newtonsoft.Json.Utilities.LinqBridge;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
 #else
 using System.Linq;
 #endif
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Collections;
 
-namespace Newtonsoft.Json.Linq
+namespace Newtonsoft.Json.ForRevit.Linq
 {
     /// <summary>
     /// Represents a collection of <see cref="JToken"/> objects.

@@ -28,14 +28,14 @@ using System.Collections.Generic;
 #if HAVE_BIG_INTEGER
 using System.Numerics;
 #endif
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Schema;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Schema;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Globalization;
 using System.Text.RegularExpressions;
 using System.IO;
 #if !HAVE_LINQ
-using Newtonsoft.Json.Utilities.LinqBridge;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
 #else
 using System.Linq;
 
@@ -43,7 +43,7 @@ using System.Linq;
 
 #nullable disable
 
-namespace Newtonsoft.Json
+namespace Newtonsoft.Json.ForRevit
 {
     /// <summary>
     /// <para>

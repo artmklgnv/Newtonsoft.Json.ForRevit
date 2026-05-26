@@ -9,8 +9,8 @@
     <Product>Json.NET</Product>
     <NeutralLanguage>en-US</NeutralLanguage>
     <Copyright>Copyright © James Newton-King 2008</Copyright>
-    <AssemblyName>Newtonsoft.Json.Tests</AssemblyName>
-    <RootNamespace>Newtonsoft.Json.Tests</RootNamespace>
+    <AssemblyName>Newtonsoft.Json.ForRevit.Tests</AssemblyName>
+    <RootNamespace>Newtonsoft.Json.ForRevit.Tests</RootNamespace>
     <IsPackable>false</IsPackable>
     <!-- Workaround for https://github.com/nunit/nunit3-vs-adapter/issues/296 -->
     <DebugType Condition="'$(TargetFramework)' != '' AND '$(TargetFramework)' != 'netcoreapp2.1' AND '$(TargetFramework)' != 'netcoreapp3.1' AND '$(TargetFramework)' != 'net5.0' AND '$(TargetFramework)' != 'net6.0'">Full</DebugType>    
@@ -40,7 +40,7 @@
     <None Include="PoisonText.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj" />
+    <ProjectReference Include="..\Newtonsoft.Json.ForRevit\Newtonsoft.Json.ForRevit.csproj" />
   </ItemGroup>
   
   <ItemGroup Condition="'$(TargetFramework)'=='net46'">

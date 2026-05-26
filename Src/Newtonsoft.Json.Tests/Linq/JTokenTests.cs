@@ -29,26 +29,26 @@ using System.Collections.Generic;
 using System.Numerics;
 #endif
 using System.Text;
-using Newtonsoft.Json.Converters;
+using Newtonsoft.Json.ForRevit.Converters;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 using TestCase = Xunit.InlineDataAttribute;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 using System.IO;
 #if NET20
-using Newtonsoft.Json.Utilities.LinqBridge;
+using Newtonsoft.Json.ForRevit.Utilities.LinqBridge;
 #else
 using System.Linq;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 
 #endif
 
-namespace Newtonsoft.Json.Tests.Linq
+namespace Newtonsoft.Json.ForRevit.Tests.Linq
 {
     [TestFixture]
     public class JTokenTests : TestFixtureBase
@@ -994,7 +994,7 @@ namespace Newtonsoft.Json.Tests.Linq
             {
                 JArray a = new JArray();
                 a.Add(new JProperty("PropertyName"));
-            }, "Can not add Newtonsoft.Json.Linq.JProperty to Newtonsoft.Json.Linq.JArray.");
+            }, "Can not add Newtonsoft.Json.ForRevit.Linq.JProperty to Newtonsoft.Json.ForRevit.Linq.JArray.");
         }
 
         [Test]
@@ -1004,7 +1004,7 @@ namespace Newtonsoft.Json.Tests.Linq
             {
                 JObject o = new JObject();
                 o.Add(5);
-            }, "Can not add Newtonsoft.Json.Linq.JValue to Newtonsoft.Json.Linq.JObject.");
+            }, "Can not add Newtonsoft.Json.ForRevit.Linq.JValue to Newtonsoft.Json.ForRevit.Linq.JObject.");
         }
 
         [Test]

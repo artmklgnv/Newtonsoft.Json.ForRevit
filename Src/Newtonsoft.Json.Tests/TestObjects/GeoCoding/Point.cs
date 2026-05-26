@@ -25,7 +25,7 @@
 
 using System.Collections.Generic;
 
-namespace Newtonsoft.Json.Tests.TestObjects.GeoCoding
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects.GeoCoding
 {
     public class Point
     {

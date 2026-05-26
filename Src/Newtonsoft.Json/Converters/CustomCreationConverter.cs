@@ -26,9 +26,9 @@
 using System;
 using System.Diagnostics.CodeAnalysis;
 using System.Reflection;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json.Converters
+namespace Newtonsoft.Json.ForRevit.Converters
 {
     /// <summary>
     /// Creates a custom object.

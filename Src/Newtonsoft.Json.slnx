@@ -9,8 +9,8 @@
     <File Path="global.json" />
     <File Path="NuGet.Config" />
   </Folder>
-  <Project Path="Newtonsoft.Json.FuzzTests/Newtonsoft.Json.FuzzTests.csproj" />
-  <Project Path="Newtonsoft.Json.TestConsole/Newtonsoft.Json.TestConsole.csproj" />
-  <Project Path="Newtonsoft.Json.Tests/Newtonsoft.Json.Tests.csproj" />
-  <Project Path="Newtonsoft.Json/Newtonsoft.Json.csproj" />
+  <Project Path="Newtonsoft.Json.ForRevit.FuzzTests/Newtonsoft.Json.ForRevit.FuzzTests.csproj" />
+  <Project Path="Newtonsoft.Json.ForRevit.TestConsole/Newtonsoft.Json.ForRevit.TestConsole.csproj" />
+  <Project Path="Newtonsoft.Json.ForRevit.Tests/Newtonsoft.Json.ForRevit.Tests.csproj" />
+  <Project Path="Newtonsoft.Json.ForRevit/Newtonsoft.Json.ForRevit.csproj" />
 </Solution>

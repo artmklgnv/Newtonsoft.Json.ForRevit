@@ -25,20 +25,20 @@
 
 #if !(PORTABLE || DNXCORE50 || PORTABLE40) || NETSTANDARD2_0 || NET6_0_OR_GREATER
 using System;
-using Newtonsoft.Json.Converters;
+using Newtonsoft.Json.ForRevit.Converters;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Tests.TestObjects;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects;
 using System.Data;
 using System.IO;
 
-namespace Newtonsoft.Json.Tests.Converters
+namespace Newtonsoft.Json.ForRevit.Tests.Converters
 {
     public class DataSetConverterTests : TestFixtureBase
     {

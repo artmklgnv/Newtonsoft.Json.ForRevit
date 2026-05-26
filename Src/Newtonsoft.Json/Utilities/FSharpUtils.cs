@@ -30,11 +30,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using System.Text;
-using Newtonsoft.Json.Serialization;
+using Newtonsoft.Json.ForRevit.Serialization;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 
-namespace Newtonsoft.Json.Utilities
+namespace Newtonsoft.Json.ForRevit.Utilities
 {
     internal class FSharpFunction
     {
@@ -148,8 +148,8 @@ namespace Newtonsoft.Json.Utilities
 
             // if no matching method then attempt to find with nonpublic flag
             // this is required because in WinApps some methods are private but always using NonPublic breaks medium trust
-            // https://github.com/JamesNK/Newtonsoft.Json/pull/649
-            // https://github.com/JamesNK/Newtonsoft.Json/issues/821
+            // https://github.com/JamesNK/Newtonsoft.Json.ForRevit/pull/649
+            // https://github.com/JamesNK/Newtonsoft.Json.ForRevit/issues/821
             if (methodInfo == null && (bindingFlags & BindingFlags.NonPublic) != BindingFlags.NonPublic)
             {
                 methodInfo = type.GetMethod(methodName, bindingFlags | BindingFlags.NonPublic)!;

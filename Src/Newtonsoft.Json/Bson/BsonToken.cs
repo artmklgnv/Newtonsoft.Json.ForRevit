@@ -28,7 +28,7 @@ using System.Collections.Generic;
 
 #nullable disable
 
-namespace Newtonsoft.Json.Bson
+namespace Newtonsoft.Json.ForRevit.Bson
 {
     internal abstract class BsonToken
     {

@@ -27,7 +27,7 @@
 using System;
 using System.ComponentModel;
 
-namespace Newtonsoft.Json.Linq
+namespace Newtonsoft.Json.ForRevit.Linq
 {
     /// <summary>
     /// Represents a view of a <see cref="JProperty"/>.

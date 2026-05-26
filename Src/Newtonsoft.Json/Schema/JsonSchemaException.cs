@@ -28,7 +28,7 @@ using System.Runtime.Serialization;
 
 #nullable disable
 
-namespace Newtonsoft.Json.Schema
+namespace Newtonsoft.Json.ForRevit.Schema
 {
     /// <summary>
     /// <para>

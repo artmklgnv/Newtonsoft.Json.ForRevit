@@ -24,13 +24,13 @@
 #endregion
 
 #pragma warning disable 618
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Schema;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Schema;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Newtonsoft.Json.Tests.Documentation.Samples.Schema
+namespace Newtonsoft.Json.ForRevit.Tests.Documentation.Samples.Schema
 {
     public class RefJsonSchemaResolver
     {

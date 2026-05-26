@@ -33,18 +33,18 @@ using System.Linq;
 using System.Numerics;
 #endif
 using System.Text;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Globalization;
 
-namespace Newtonsoft.Json.Tests.Linq
+namespace Newtonsoft.Json.ForRevit.Tests.Linq
 {
     [TestFixture]
     public class DynamicTests : TestFixtureBase
@@ -952,7 +952,7 @@ namespace Newtonsoft.Json.Tests.Linq
 
             ExceptionAssert.Throws<InvalidOperationException>(
                 () => { JObject token = json.uid; },
-                "Can not convert from System.Guid to Newtonsoft.Json.Linq.JObject.");
+                "Can not convert from System.Guid to Newtonsoft.Json.ForRevit.Linq.JObject.");
         }
     }
 

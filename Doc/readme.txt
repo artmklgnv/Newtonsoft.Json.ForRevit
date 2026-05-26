@@ -1,7 +1,7 @@
 Json.NET
 
 https://www.newtonsoft.com/json
-https://github.com/JamesNK/Newtonsoft.Json
+https://github.com/JamesNK/Newtonsoft.Json.ForRevit
 
 
 Description:

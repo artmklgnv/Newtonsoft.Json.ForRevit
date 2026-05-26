@@ -27,10 +27,10 @@
 using System;
 using System.Data;
 using System.Diagnostics.CodeAnalysis;
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json.Converters
+namespace Newtonsoft.Json.ForRevit.Converters
 {
     /// <summary>
     /// Converts a <see cref="DataSet"/> to and from JSON.

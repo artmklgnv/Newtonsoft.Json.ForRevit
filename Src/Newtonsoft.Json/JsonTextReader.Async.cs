@@ -32,11 +32,11 @@ using System.Threading;
 using System.Numerics;
 #endif
 using System.Threading.Tasks;
-using Newtonsoft.Json.Serialization;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Serialization;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Diagnostics;
 
-namespace Newtonsoft.Json
+namespace Newtonsoft.Json.ForRevit
 {
     public partial class JsonTextReader
     {

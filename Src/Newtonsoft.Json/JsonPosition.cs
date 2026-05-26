@@ -28,9 +28,9 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Text;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 
-namespace Newtonsoft.Json
+namespace Newtonsoft.Json.ForRevit
 {
     internal enum JsonContainerType
     {

@@ -11,17 +11,17 @@
       can extract the pieces of JSON you want to deserialize before passing them to the
       Json.NET serializer.</para>
 
-<code lang="cs" source="..\Src\Newtonsoft.Json.Tests\Documentation\SerializationTests.cs" region="SerializingPartialJsonFragmentsObject" title="Fragments Object" />
-<code lang="cs" source="..\Src\Newtonsoft.Json.Tests\Documentation\SerializationTests.cs" region="SerializingPartialJsonFragmentsExample" title="Deserializing Partial JSON Fragment Example" />
+<code lang="cs" source="..\Src\Newtonsoft.Json.ForRevit.Tests\Documentation\SerializationTests.cs" region="SerializingPartialJsonFragmentsObject" title="Fragments Object" />
+<code lang="cs" source="..\Src\Newtonsoft.Json.ForRevit.Tests\Documentation\SerializationTests.cs" region="SerializingPartialJsonFragmentsExample" title="Deserializing Partial JSON Fragment Example" />
 
     </introduction>
     <relatedTopics>
-      <codeEntityReference>T:Newtonsoft.Json.JsonReader</codeEntityReference>
-      <codeEntityReference>T:Newtonsoft.Json.JsonWriter</codeEntityReference>
-      <codeEntityReference>T:Newtonsoft.Json.Linq.JTokenReader</codeEntityReference>
-      <codeEntityReference>T:Newtonsoft.Json.Linq.JTokenWriter</codeEntityReference>
-      <codeEntityReference>T:Newtonsoft.Json.Bson.BsonReader</codeEntityReference>
-      <codeEntityReference>T:Newtonsoft.Json.Bson.BsonWriter</codeEntityReference>
+      <codeEntityReference>T:Newtonsoft.Json.ForRevit.JsonReader</codeEntityReference>
+      <codeEntityReference>T:Newtonsoft.Json.ForRevit.JsonWriter</codeEntityReference>
+      <codeEntityReference>T:Newtonsoft.Json.ForRevit.Linq.JTokenReader</codeEntityReference>
+      <codeEntityReference>T:Newtonsoft.Json.ForRevit.Linq.JTokenWriter</codeEntityReference>
+      <codeEntityReference>T:Newtonsoft.Json.ForRevit.Bson.BsonReader</codeEntityReference>
+      <codeEntityReference>T:Newtonsoft.Json.ForRevit.Bson.BsonWriter</codeEntityReference>
     </relatedTopics>
   </developerConceptualDocument>
 </topic>

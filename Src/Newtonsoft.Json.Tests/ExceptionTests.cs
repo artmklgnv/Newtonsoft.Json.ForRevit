@@ -28,17 +28,17 @@ using System.IO;
 #if !(PORTABLE || DNXCORE50) || NETSTANDARD2_0 || NET6_0_OR_GREATER
 using System.Runtime.Serialization.Formatters.Binary;
 #endif
-using Newtonsoft.Json.Schema;
+using Newtonsoft.Json.ForRevit.Schema;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 
 #endif
 
-namespace Newtonsoft.Json.Tests
+namespace Newtonsoft.Json.ForRevit.Tests
 {
     [TestFixture]
     public class ExceptionTests : TestFixtureBase
@@ -47,7 +47,7 @@ namespace Newtonsoft.Json.Tests
         public void JsonSerializationException()
         {
             JsonSerializationException exception = new JsonSerializationException();
-            Assert.AreEqual("Exception of type 'Newtonsoft.Json.JsonSerializationException' was thrown.", exception.Message);
+            Assert.AreEqual("Exception of type 'Newtonsoft.Json.ForRevit.JsonSerializationException' was thrown.", exception.Message);
 
             exception = new JsonSerializationException("Message!");
             Assert.AreEqual("Message!", exception.Message);
@@ -62,7 +62,7 @@ namespace Newtonsoft.Json.Tests
         public void JsonWriterException()
         {
             JsonWriterException exception = new JsonWriterException();
-            Assert.AreEqual("Exception of type 'Newtonsoft.Json.JsonWriterException' was thrown.", exception.Message);
+            Assert.AreEqual("Exception of type 'Newtonsoft.Json.ForRevit.JsonWriterException' was thrown.", exception.Message);
 
             exception = new JsonWriterException("Message!");
             Assert.AreEqual("Message!", exception.Message);
@@ -77,7 +77,7 @@ namespace Newtonsoft.Json.Tests
         public void JsonReaderException()
         {
             JsonReaderException exception = new JsonReaderException();
-            Assert.AreEqual("Exception of type 'Newtonsoft.Json.JsonReaderException' was thrown.", exception.Message);
+            Assert.AreEqual("Exception of type 'Newtonsoft.Json.ForRevit.JsonReaderException' was thrown.", exception.Message);
 
             exception = new JsonReaderException("Message!");
             Assert.AreEqual("Message!", exception.Message);
@@ -93,7 +93,7 @@ namespace Newtonsoft.Json.Tests
         public void JsonSchemaException()
         {
             JsonSchemaException exception = new JsonSchemaException();
-            Assert.AreEqual("Exception of type 'Newtonsoft.Json.Schema.JsonSchemaException' was thrown.", exception.Message);
+            Assert.AreEqual("Exception of type 'Newtonsoft.Json.ForRevit.Schema.JsonSchemaException' was thrown.", exception.Message);
 
             exception = new JsonSchemaException("Message!");
             Assert.AreEqual("Message!", exception.Message);

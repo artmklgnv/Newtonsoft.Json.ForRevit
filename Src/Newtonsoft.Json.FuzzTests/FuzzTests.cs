@@ -1,7 +1,7 @@
 using System;
 using System.IO;
 
-namespace Newtonsoft.Json.FuzzTests
+namespace Newtonsoft.Json.ForRevit.FuzzTests
 {
     public static class Fuzzers
     {

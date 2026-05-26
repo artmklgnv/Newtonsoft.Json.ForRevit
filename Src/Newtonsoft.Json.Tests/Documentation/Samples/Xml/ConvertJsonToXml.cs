@@ -32,13 +32,13 @@ using System.Xml.Linq;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 
 #endif
 
-namespace Newtonsoft.Json.Tests.Documentation.Samples.Xml
+namespace Newtonsoft.Json.ForRevit.Tests.Documentation.Samples.Xml
 {
     [TestFixture]
     public class ConvertJsonToXml : TestFixtureBase

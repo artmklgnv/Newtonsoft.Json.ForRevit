@@ -24,9 +24,9 @@
 #endregion
 
 using System;
-using Newtonsoft.Json.Converters;
+using Newtonsoft.Json.ForRevit.Converters;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     [JsonObject(MemberSerialization = MemberSerialization.OptIn)]
     public interface IInterfaceObject

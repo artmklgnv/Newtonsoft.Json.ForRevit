@@ -28,7 +28,7 @@ using System.Runtime.Serialization;
 
 #if !NET20
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     [DataContract]
     public class Computer

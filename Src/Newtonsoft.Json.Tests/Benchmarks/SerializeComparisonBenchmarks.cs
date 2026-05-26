@@ -38,11 +38,11 @@ using System.Runtime.Serialization.Json;
 using System.Text;
 using System.Threading.Tasks;
 using BenchmarkDotNet.Attributes;
-using Newtonsoft.Json.Bson;
-using Newtonsoft.Json.Linq;
-using Newtonsoft.Json.Tests.TestObjects;
+using Newtonsoft.Json.ForRevit.Bson;
+using Newtonsoft.Json.ForRevit.Linq;
+using Newtonsoft.Json.ForRevit.Tests.TestObjects;
 
-namespace Newtonsoft.Json.Tests.Benchmarks
+namespace Newtonsoft.Json.ForRevit.Tests.Benchmarks
 {
     public class SerializeComparisonBenchmarks
     {

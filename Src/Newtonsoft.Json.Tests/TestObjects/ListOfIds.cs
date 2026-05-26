@@ -25,10 +25,10 @@
 
 using System;
 using System.Collections.Generic;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 using System.Reflection;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public class ListOfIds<T> : JsonConverter where T : Bar, new()
     {
@@ -67,7 +67,7 @@ namespace Newtonsoft.Json.Tests.TestObjects
         public override bool CanConvert(Type objectType)
         {
 #if DNXCORE50 && !(NETSTANDARD2_0 || NET6_0_OR_GREATER)
-            return Newtonsoft.Json.Utilities.TypeExtensions.IsAssignableFrom(typeof(IList<T>), objectType);
+            return Newtonsoft.Json.ForRevit.Utilities.TypeExtensions.IsAssignableFrom(typeof(IList<T>), objectType);
 #else
             return typeof(IList<T>).IsAssignableFrom(objectType);
 #endif

@@ -30,7 +30,7 @@ using System.ComponentModel;
 using System.Linq;
 using System.Text;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public class DateTimeTestClass
     {

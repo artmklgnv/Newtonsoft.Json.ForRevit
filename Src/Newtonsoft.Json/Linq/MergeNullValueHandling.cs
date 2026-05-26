@@ -25,7 +25,7 @@
 
 using System;
 
-namespace Newtonsoft.Json.Linq
+namespace Newtonsoft.Json.ForRevit.Linq
 {
     /// <summary>
     /// Specifies how null value properties are merged.

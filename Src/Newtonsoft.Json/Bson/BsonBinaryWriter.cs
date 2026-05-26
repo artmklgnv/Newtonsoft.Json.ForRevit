@@ -27,11 +27,11 @@ using System;
 using System.Globalization;
 using System.IO;
 using System.Text;
-using Newtonsoft.Json.Utilities;
+using Newtonsoft.Json.ForRevit.Utilities;
 
 #nullable disable
 
-namespace Newtonsoft.Json.Bson
+namespace Newtonsoft.Json.ForRevit.Bson
 {
     internal class BsonBinaryWriter
     {

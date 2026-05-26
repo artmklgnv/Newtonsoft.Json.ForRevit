@@ -26,9 +26,9 @@
 #if !(PORTABLE || PORTABLE40 || DNXCORE50)
 using NUnit.Framework;
 using System.Web.UI;
-using Newtonsoft.Json.Linq;
+using Newtonsoft.Json.ForRevit.Linq;
 
-namespace Newtonsoft.Json.Tests.Linq.ComponentModel
+namespace Newtonsoft.Json.ForRevit.Tests.Linq.ComponentModel
 {
     [TestFixture]
     public class BindingTests : TestFixtureBase

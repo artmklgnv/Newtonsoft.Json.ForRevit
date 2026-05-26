@@ -25,7 +25,7 @@
 
 using System.Collections.Generic;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public abstract class AbstractDictionaryTestClass<TKey, TValue> : Dictionary<TKey, TValue>
     {

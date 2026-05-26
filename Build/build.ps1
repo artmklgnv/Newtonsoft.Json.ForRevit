@@ -4,7 +4,7 @@
   $majorWithReleaseVersion = "13.0.4"
   $nugetPrerelease = $null
   $version = GetVersion $majorWithReleaseVersion
-  $packageId = "Newtonsoft.Json"
+  $packageId = "Newtonsoft.Json.ForRevit"
   $signAssemblies = $false
   $signKeyPath = "C:\Development\Releases\newtonsoft.snk"
   $buildDocumentation = $false
@@ -91,7 +91,7 @@ task Package -depends Build {
   {
     $finalDir = $build.Framework
 
-    $sourcePath = "$sourceDir\Newtonsoft.Json\bin\Release\$finalDir"
+    $sourcePath = "$sourceDir\Newtonsoft.Json.ForRevit\bin\Release\$finalDir"
 
     if (!(Test-Path -path $sourcePath))
     {
@@ -106,8 +106,8 @@ task Package -depends Build {
     Write-Host -ForegroundColor Green "Copy NuGet package"
 
     mkdir $workingDir\NuGet
-    move -Path $sourceDir\Newtonsoft.Json\bin\Release\*.nupkg -Destination $workingDir\NuGet
-    move -Path $sourceDir\Newtonsoft.Json\bin\Release\*.snupkg -Destination $workingDir\NuGet
+    move -Path $sourceDir\Newtonsoft.Json.ForRevit\bin\Release\*.nupkg -Destination $workingDir\NuGet
+    move -Path $sourceDir\Newtonsoft.Json.ForRevit\bin\Release\*.snupkg -Destination $workingDir\NuGet
   }
 
   Write-Host "Build documentation: $buildDocumentation"
@@ -136,7 +136,7 @@ task Package -depends Build {
   
   # include fuzz tests in ADO pipeline artifacts
   mkdir $workingDir\FuzzTests
-  Copy-Item -Path $sourceDir\Newtonsoft.Json.FuzzTests\bin\Release\net6.0\* -Destination $workingDir\FuzzTests
+  Copy-Item -Path $sourceDir\Newtonsoft.Json.ForRevit.FuzzTests\bin\Release\net6.0\* -Destination $workingDir\FuzzTests
 
   Compress-Archive -Path $workingDir\Package\* -DestinationPath $workingDir\$zipFileName
 }
@@ -151,7 +151,7 @@ task Test -depends Build {
 
 function NetCliBuild()
 {
-  $projectPath = "$sourceDir\Newtonsoft.Json.slnx"
+  $projectPath = "$sourceDir\Newtonsoft.Json.ForRevit.slnx"
   $libraryFrameworks = ($script:enabledBuilds | Select-Object @{Name="Framework";Expression={$_.Framework}} | select -expand Framework) -join ";"
   $testFrameworks = ($script:enabledBuilds | Select-Object @{Name="Resolved";Expression={if ($_.TestFramework -ne $null) { $_.TestFramework } else { $_.Framework }}} | select -expand Resolved) -join ";"
 
@@ -227,8 +227,8 @@ function GetMsBuildPath()
 
 function NetCliTests($build)
 {
-  $projectPath = "$sourceDir\Newtonsoft.Json.Tests\Newtonsoft.Json.Tests.csproj"
-  $location = "$sourceDir\Newtonsoft.Json.Tests"
+  $projectPath = "$sourceDir\Newtonsoft.Json.ForRevit.Tests\Newtonsoft.Json.ForRevit.Tests.csproj"
+  $location = "$sourceDir\Newtonsoft.Json.ForRevit.Tests"
   $testDir = if ($build.TestFramework -ne $null) { $build.TestFramework } else { $build.Framework }
 
   try
@@ -254,14 +254,14 @@ function NUnitTests($build)
 {
   $testDir = if ($build.TestFramework -ne $null) { $build.TestFramework } else { $build.Framework }
   $framework = $build.NUnitFramework
-  $testRunDir = "$sourceDir\Newtonsoft.Json.Tests\bin\Release\$testDir"
+  $testRunDir = "$sourceDir\Newtonsoft.Json.ForRevit.Tests\bin\Release\$testDir"
 
   Write-Host -ForegroundColor Green "Running NUnit tests $testDir"
   Write-Host
   try
   {
     Set-Location $testRunDir
-    exec { & $nunitConsolePath\tools\nunit3-console.exe "$testRunDir\Newtonsoft.Json.Tests.dll" --framework=$framework --result=$workingDir\$testDir.xml --out=$workingDir\$testDir.txt | Out-Default } "Error running $testDir tests"
+    exec { & $nunitConsolePath\tools\nunit3-console.exe "$testRunDir\Newtonsoft.Json.ForRevit.Tests.dll" --framework=$framework --result=$workingDir\$testDir.xml --out=$workingDir\$testDir.txt | Out-Default } "Error running $testDir tests"
   }
   finally
   {

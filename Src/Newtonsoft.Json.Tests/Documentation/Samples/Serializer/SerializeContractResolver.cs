@@ -26,17 +26,17 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
-using Newtonsoft.Json.Serialization;
+using Newtonsoft.Json.ForRevit.Serialization;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 
 #endif
 
-namespace Newtonsoft.Json.Tests.Documentation.Samples.Serializer
+namespace Newtonsoft.Json.ForRevit.Tests.Documentation.Samples.Serializer
 {
     [TestFixture]
     public class SerializeContractResolver : TestFixtureBase

@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Newtonsoft.Json.Linq.JsonPath
+namespace Newtonsoft.Json.ForRevit.Linq.JsonPath
 {
     internal class QueryFilter : PathFilter
     {

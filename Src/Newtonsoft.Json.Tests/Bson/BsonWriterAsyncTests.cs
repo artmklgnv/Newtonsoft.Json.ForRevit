@@ -34,15 +34,15 @@ using System.Threading.Tasks;
 #if DNXCORE50
 using Xunit;
 using Test = Xunit.FactAttribute;
-using Assert = Newtonsoft.Json.Tests.XUnitAssert;
+using Assert = Newtonsoft.Json.ForRevit.Tests.XUnitAssert;
 #else
 using NUnit.Framework;
 #endif
-using Newtonsoft.Json.Bson;
+using Newtonsoft.Json.ForRevit.Bson;
 using System.IO;
 using System.Globalization;
 
-namespace Newtonsoft.Json.Tests.Bson
+namespace Newtonsoft.Json.ForRevit.Tests.Bson
 {
     [TestFixture]
     public class BsonWriterAsyncTests : TestFixtureBase

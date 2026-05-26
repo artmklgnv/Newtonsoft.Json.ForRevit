@@ -26,11 +26,11 @@
 using System;
 using System.Diagnostics;
 using BenchmarkDotNet.Running;
-using Newtonsoft.Json;
-using Newtonsoft.Json.Tests.Benchmarks;
+using Newtonsoft.Json.ForRevit;
+using Newtonsoft.Json.ForRevit.Tests.Benchmarks;
 using System.Reflection;
 
-namespace Newtonsoft.Json.TestConsole
+namespace Newtonsoft.Json.ForRevit.TestConsole
 {
     public class Program
     {

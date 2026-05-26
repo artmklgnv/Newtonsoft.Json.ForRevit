@@ -26,7 +26,7 @@
 using System.Globalization;
 using System.IO;
 
-namespace Newtonsoft.Json.Linq
+namespace Newtonsoft.Json.ForRevit.Linq
 {
     /// <summary>
     /// Represents a raw JSON string.

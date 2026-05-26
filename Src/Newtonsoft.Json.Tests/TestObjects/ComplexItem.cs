@@ -25,7 +25,7 @@
 
 using System.IO;
 
-namespace Newtonsoft.Json.Tests.TestObjects
+namespace Newtonsoft.Json.ForRevit.Tests.TestObjects
 {
     public class ComplexItem : ItemBase
     {

@@ -1,7 +1,7 @@
-# ![Logo](https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json/master/Doc/icons/logo.jpg) Json.NET
+# ![Logo](https://raw.githubusercontent.com/JamesNK/Newtonsoft.Json.ForRevit/master/Doc/icons/logo.jpg) Json.NET
 
-[![NuGet version (Newtonsoft.Json)](https://img.shields.io/nuget/v/Newtonsoft.Json.svg?style=flat-square)](https://www.nuget.org/packages/Newtonsoft.Json/)
-[![Build status](https://dev.azure.com/jamesnk/Public/_apis/build/status/JamesNK.Newtonsoft.Json?branchName=master)](https://dev.azure.com/jamesnk/Public/_build/latest?definitionId=8)
+[![NuGet version (Newtonsoft.Json.ForRevit)](https://img.shields.io/nuget/v/Newtonsoft.Json.ForRevit.svg?style=flat-square)](https://www.nuget.org/packages/Newtonsoft.Json.ForRevit/)
+[![Build status](https://dev.azure.com/jamesnk/Public/_apis/build/status/JamesNK.Newtonsoft.Json.ForRevit?branchName=master)](https://dev.azure.com/jamesnk/Public/_build/latest?definitionId=8)
 
 Json.NET is a popular high-performance JSON framework for .NET
 
@@ -64,8 +64,8 @@ string json = o.ToString();
 
 - [Homepage](https://www.newtonsoft.com/json)
 - [Documentation](https://www.newtonsoft.com/json/help)
-- [NuGet Package](https://www.nuget.org/packages/Newtonsoft.Json)
-- [Release Notes](https://github.com/JamesNK/Newtonsoft.Json/releases)
-- [Contributing Guidelines](https://github.com/JamesNK/Newtonsoft.Json/blob/master/CONTRIBUTING.md)
-- [License](https://github.com/JamesNK/Newtonsoft.Json/blob/master/LICENSE.md)
+- [NuGet Package](https://www.nuget.org/packages/Newtonsoft.Json.ForRevit)
+- [Release Notes](https://github.com/JamesNK/Newtonsoft.Json.ForRevit/releases)
+- [Contributing Guidelines](https://github.com/JamesNK/Newtonsoft.Json.ForRevit/blob/master/CONTRIBUTING.md)
+- [License](https://github.com/JamesNK/Newtonsoft.Json.ForRevit/blob/master/LICENSE.md)
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/json.net)
